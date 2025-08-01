@@ -6,7 +6,7 @@ namespace SchoStack.AspNetCore.HtmlConventions.Core
 {
     public class ConventionAction : IConventionAction
     {
-        protected readonly Func<RequestData, bool> Condition;
+        protected readonly Builder.ConditionDelegate Condition;
         protected readonly IList<Builder> Builders;
         protected readonly IList<Modifier> Modifiers;
 

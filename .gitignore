@@ -16,3 +16,5 @@ dev_*
 *.tss
 .vs
 project.lock.json
+launchSettings.json
+appsettings.*.json
